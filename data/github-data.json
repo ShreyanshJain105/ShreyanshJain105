@@ -27,7 +27,7 @@
     "hireable": true,
     "bio": "Full-Stack Developer & QA Engineer  \r\nManual Testing \u2022 API Testing \u2022 Selenium \u2022 Java \u2022 Spring Boot \u2022 React  Open to QA / SDET opportunities",
     "twitter_username": null,
-    "public_repos": 52,
+    "public_repos": 53,
     "public_gists": 0,
     "followers": 7,
     "following": 7,
@@ -35,6 +35,116 @@
     "updated_at": "2026-11-17T09:36:34Z"
   },
   "repositories": [
+    {
+      "id": 1486732902,
+      "node_id": "R_kgDOWJ2-Zg",
+      "name": "plusehealth",
+      "full_name": "ShreyanshJain105/plusehealth",
+      "private": false,
+      "owner": {
+        "login": "ShreyanshJain105",
+        "id": 136733716,
+        "node_id": "U_kgDOCCZkFA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/136733716?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ShreyanshJain105",
+        "html_url": "https://github.com/ShreyanshJain105",
+        "followers_url": "https://api.github.com/users/ShreyanshJain105/followers",
+        "following_url": "https://api.github.com/users/ShreyanshJain105/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ShreyanshJain105/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ShreyanshJain105/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ShreyanshJain105/subscriptions",
+        "organizations_url": "https://api.github.com/users/ShreyanshJain105/orgs",
+        "repos_url": "https://api.github.com/users/ShreyanshJain105/repos",
+        "events_url": "https://api.github.com/users/ShreyanshJain105/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ShreyanshJain105/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/ShreyanshJain105/plusehealth",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/ShreyanshJain105/plusehealth",
+      "forks_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/forks",
+      "keys_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/teams",
+      "hooks_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/hooks",
+      "issue_events_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/events",
+      "assignees_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/tags",
+      "blobs_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/languages",
+      "stargazers_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/stargazers",
+      "contributors_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/contributors",
+      "subscribers_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/subscribers",
+      "subscription_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/subscription",
+      "commits_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/merges",
+      "archive_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/downloads",
+      "issues_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/labels{/name}",
+      "releases_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/ShreyanshJain105/plusehealth/deployments",
+      "created_at": "2026-12-07T08:07:18Z",
+      "updated_at": "2026-12-07T08:18:23Z",
+      "pushed_at": "2026-12-07T08:49:43Z",
+      "git_url": "git://github.com/ShreyanshJain105/plusehealth.git",
+      "ssh_url": "git@github.com:ShreyanshJain105/plusehealth.git",
+      "clone_url": "https://github.com/ShreyanshJain105/plusehealth.git",
+      "svn_url": "https://github.com/ShreyanshJain105/plusehealth",
+      "homepage": null,
+      "size": 442,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "TypeScript",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 1002279655,
       "node_id": "R_kgDOO72S5w",
@@ -104,13 +214,13 @@
       "deployments_url": "https://api.github.com/repos/ShreyanshJain105/ShreyanshJain105/deployments",
       "created_at": "2025-06-15T05:38:28Z",
       "updated_at": "2026-11-19T07:21:51Z",
-      "pushed_at": "2026-12-05T10:50:12Z",
+      "pushed_at": "2026-12-06T10:29:34Z",
       "git_url": "git://github.com/ShreyanshJain105/ShreyanshJain105.git",
       "ssh_url": "git@github.com:ShreyanshJain105/ShreyanshJain105.git",
       "clone_url": "https://github.com/ShreyanshJain105/ShreyanshJain105.git",
       "svn_url": "https://github.com/ShreyanshJain105/ShreyanshJain105",
       "homepage": null,
-      "size": 255,
+      "size": 261,
       "stargazers_count": 1,
       "watchers_count": 1,
       "language": "Python",
@@ -5849,14 +5959,10 @@
     "2026-11-17": 6
   },
   "contribution_calendar": {
-    "totalContributions": 298,
+    "totalContributions": 302,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-07",
-            "contributionCount": 0
-          },
           {
             "date": "2025-12-08",
             "contributionCount": 0
@@ -7520,10 +7626,14 @@
           {
             "date": "2026-12-06",
             "contributionCount": 0
+          },
+          {
+            "date": "2026-12-07",
+            "contributionCount": 4
           }
         ]
       }
     ]
   },
-  "generated_at": "2026-12-06T10:29:31.171501+00:00"
+  "generated_at": "2026-12-07T11:41:47.091591+00:00"
 }
